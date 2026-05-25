@@ -1,0 +1,1 @@
+# vibecoding-and-openspec
